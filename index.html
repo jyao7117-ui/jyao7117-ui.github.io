@@ -106,6 +106,31 @@ a{color:inherit;text-decoration:none}
 .skill-content h3{font-size:1.125rem;font-weight:700;margin-bottom:8px}
 .skill-content p{font-size:.8125rem;color:rgba(255,255,255,.5);line-height:1.6}
 @media(max-width:768px){.about-intro-grid,.whatcanido-inner{grid-template-columns:1fr;gap:48px}.about-intro,.whatcanido{padding:60px 24px}}
+
+/* resume / cv */
+.resume{padding:100px 48px;background:var(--white)}
+.resume-inner{max-width:1200px;margin:0 auto}
+.resume-head{display:grid;grid-template-columns:1fr 1fr;gap:80px;align-items:end;margin-top:24px;margin-bottom:56px}
+.resume-head-cn{font-size:clamp(1.25rem,2.4vw,1.75rem);font-weight:800;line-height:1.6}
+.resume-lead{font-size:.875rem;line-height:2;color:#555;margin-top:20px}
+.resume-head-en{font-size:.75rem;line-height:1.9;color:var(--mid);font-style:italic}
+.resume-stats{margin-bottom:72px}
+.resume-cols{display:grid;grid-template-columns:1fr 1fr;gap:0}
+.resume-col{padding:40px 40px 40px 0}
+.resume-col+.resume-col{padding:40px 0 40px 40px;border-left:1px solid var(--gray)}
+.resume-col-title{font-family:var(--font-en);font-size:.6875rem;font-weight:700;letter-spacing:.25em;color:var(--accent);margin-bottom:8px}
+.resume-col-sub{font-size:.75rem;color:var(--mid);margin-bottom:20px}
+.resume-item{padding:18px 0;border-bottom:1px solid var(--gray)}
+.resume-item:last-child{border-bottom:0}
+.resume-item h4{font-size:.9375rem;font-weight:700;line-height:1.5;margin-bottom:4px}
+.resume-item .meta{font-family:var(--font-en);font-size:.6875rem;letter-spacing:.06em;color:var(--accent);margin-bottom:8px}
+.resume-item p{font-size:.8125rem;line-height:1.85;color:#666}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+.chips span{font-size:.6875rem;font-weight:600;padding:5px 12px;background:var(--gray);border-radius:2px;color:var(--dark)}
+.resume-toolbox{display:grid;grid-template-columns:repeat(3,1fr);gap:48px;margin-top:72px;padding-top:40px;border-top:3px solid var(--black)}
+.resume-toolbox h4{font-family:var(--font-en);font-size:.6875rem;font-weight:700;letter-spacing:.2em;color:var(--accent);margin-bottom:14px}
+@media(max-width:1024px){.resume-head{grid-template-columns:1fr;gap:24px}.resume-toolbox{gap:24px}}
+@media(max-width:768px){.resume{padding:60px 24px}.resume-cols{grid-template-columns:1fr}.resume-col,.resume-col+.resume-col{padding:32px 0;border-left:0}.resume-col+.resume-col{border-top:1px solid var(--gray)}.resume-toolbox{grid-template-columns:1fr;gap:32px}.resume-stats{margin-bottom:48px}}
 </style>
 </head>
 <body>
@@ -113,6 +138,7 @@ a{color:inherit;text-decoration:none}
 <a href="#" class="nav-logo">JANE</a>
 <ul class="nav-links" id="navLinks">
 <li><a href="#about">About</a></li>
+<li><a href="#resume">Résumé</a></li>
 <li><a href="#cases">Work</a></li>
 <li><a href="#contact">Contact</a></li>
 </ul>
@@ -180,6 +206,81 @@ a{color:inherit;text-decoration:none}
 <p>小红书运营 / 视频剪辑 / 社交媒体 / 内容策划</p>
 </div>
 </div>
+</div>
+</div>
+</section>
+
+<section class="resume" id="resume">
+<div class="resume-inner">
+<div class="section-label accent-text reveal">ABOUT / RESUME</div>
+<div class="resume-head reveal">
+<div>
+<p class="resume-head-cn">传播学硕士 × 视觉传达设计本科，<br>从策略策划到视觉落地的全链路实操。</p>
+<p class="resume-lead">累计主导或参与品牌策划、活动落地项目 50+，涵盖政企合作、快消品牌、文化 IP 等多类型客户。擅长把策略洞察转化为可执行方案，具备跨部门协调与项目全流程管理能力；设计审美为品牌方案的视觉表达提供专业判断力。</p>
+</div>
+<p class="resume-head-en">Master of Communication Studies × Bachelor of Visual Communication Design. Full-cycle brand practice from strategy to execution across 50+ projects — government & enterprise collaborations, FMCG brands and cultural IP. I turn strategic insight into workable plans, and use design judgment to keep every deliverable sharp.</p>
+</div>
+<div class="stats-bar reveal">
+<div class="stat"><div class="stat-num">50+</div><div class="stat-label">品牌 / 活动项目</div></div>
+<div class="stat"><div class="stat-num">3.78</div><div class="stat-label">本科 GPA</div></div>
+<div class="stat"><div class="stat-num">NO.1</div><div class="stat-label">年级专业排名</div></div>
+<div class="stat"><div class="stat-num">200+</div><div class="stat-label">线下沙龙参与者</div></div>
+</div>
+<div class="resume-cols">
+<div class="resume-col reveal">
+<div class="resume-col-title">EDUCATION</div><div class="resume-col-sub">教育背景 / 获奖经历</div>
+<div class="resume-item">
+<h4>传播学 · 硕士在读</h4>
+<div class="meta">视觉传播与文化传播方向</div>
+<p>品牌区域传播 / 品牌整合营销 / 品牌 VIS 视觉设计 / 信息可视化设计 / 创意思维</p>
+</div>
+<div class="resume-item">
+<h4>视觉传达设计 · 本科</h4>
+<div class="meta">设计策划与管理方向 &middot; GPA 3.78 / 专业第一</div>
+<p>主修品牌设计策划、设计管理、品牌整合营销、VIS 视觉设计、创意思维。</p>
+</div>
+<div class="resume-item" style="border-top:2px solid var(--black);margin-top:24px">
+<h4>获奖经历</h4>
+<div class="meta">AWARDS</div>
+<p>第三届当代青年美术设计大赛「年轮指针」国奖三等奖<br>第三届「第嘉杯」中华优秀传统文化创新设计大赛 二等奖<br>学院奖 2023 秋季 · 桃花姬「三生三世桃花至桃源」优秀奖<br>学院奖 2022 秋季 ·「无穷食品」平面招贴 优秀奖 / 入围奖<br>校级大创 ·「耕梦园」高校有机蔬果品牌创新设计<br>校级大创 · 辽宁传统非遗数字文化体验馆开发与应用研究</p>
+</div>
+</div>
+<div class="resume-col reveal">
+<div class="resume-col-title">EXPERIENCE</div><div class="resume-col-sub">个人经历</div>
+<div class="resume-item">
+<h4>北京五洲汉风教育科技有限公司 · 项目执行负责人</h4>
+<p>负责央企国际青少年共创营项目的视觉设计统筹与活动落地执行，涵盖从概念到物料的完整设计链路，以及活动现场的统筹协调与执行。</p>
+</div>
+<div class="resume-item">
+<h4>杭州必见文化 · 文旅品牌策划</h4>
+<p>参与「义乌好好逛」「佛堂十月十」等文旅品牌项目策划，负责前期市场调研、策划方案撰写及客户提案辅助，协助项目从概念到落地全流程推进。</p>
+</div>
+<div class="resume-item">
+<h4>大连市政府校企合作项目 · 项目主创</h4>
+<p>担任天津街「来街里」文化活动策划设计主创，对接政府客户需求，统筹创意方案、设计执行与活动落地。</p>
+</div>
+<div class="resume-item">
+<h4>可比克品牌校园策划 · 项目主创</h4>
+<p>主导校园营销活动策划与执行，完成从创意构思、方案撰写到现场落地的全流程管理与具体执行。</p>
+</div>
+<div class="resume-item">
+<h4>自主策划运营线下自然沙龙</h4>
+<p>独立策划「寻境」「洄」等主题沙龙，从选题策划、嘉宾邀约、场地协调到现场执行全程主导，参与人数近 200，实现高转化。</p>
+</div>
+<div class="resume-item">
+<h4>大连坂茂品牌策划设计工作室 · 品牌策划设计</h4>
+<p>服务 50+ 品牌策划设计项目，负责客户需求对接、品牌方案策划及项目交付。</p>
+</div>
+<div class="resume-item">
+<h4>四川京抖云文化传媒 · 内容运营</h4>
+<p>负责短视频内容创意策划与拍摄执行，完成从选题到发布的全流程。</p>
+</div>
+</div>
+</div>
+<div class="resume-toolbox reveal">
+<div><h4>SOFTWARE SKILLS</h4><div class="chips"><span>Ps</span><span>Ai</span><span>Pr</span><span>Codex</span><span>Procreate</span><span>Xmind</span><span>Wps</span><span>ChatGPT</span></div></div>
+<div><h4>VOCATIONAL SKILLS</h4><div class="chips"><span>文案撰写</span><span>英语口语</span><span>活动策划</span><span>创意思维</span><span>排版设计</span><span>品牌管理</span></div></div>
+<div><h4>HOBBIES</h4><div class="chips"><span>绘画</span><span>音乐</span><span>电影</span><span>阅读</span><span>摄影</span></div></div>
 </div>
 </div>
 </section>
@@ -283,7 +384,7 @@ a{color:inherit;text-decoration:none}
 <div class="contact-grid reveal">
 <div class="contact-item">
 <div class="contact-item-label">EMAIL</div>
-<div class="contact-item-value">jyao716@qq.com</div>
+<div class="contact-item-value"><a href="mailto:jyao716@qq.com">jyao716@qq.com</a></div>
 </div>
 <div class="contact-item">
 <div class="contact-item-label">WECHAT</div>
@@ -291,7 +392,7 @@ a{color:inherit;text-decoration:none}
 </div>
 <div class="contact-item">
 <div class="contact-item-label">PHONE</div>
-<div class="contact-item-value">15196385203</div>
+<div class="contact-item-value"><a href="tel:15196385203">15196385203</a></div>
 </div>
 </div>
 </section>
