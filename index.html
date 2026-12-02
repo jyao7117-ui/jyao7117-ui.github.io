@@ -9,7 +9,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
 <style>
-:root{--black:#2A2520;--white:#F0EBE3;--gray:#DDD8D0;--dark:#3A3530;--mid:#8A8480;--accent:#2B5CE6;--font-en:'Inter',sans-serif;--font-cn:'PingFang SC','Microsoft YaHei',sans-serif}
+:root{--black:#2A2520;--white:#F0EBE3;--gray:#DDD8D0;--dark:#3A3530;--mid:#8A8480;--accent:#2B5CE6;--paper:#F6F2E9;--moss:#3B4A3D;--sage:#DDE5D6;--clay:#BC8A72;--font-en:'Inter',sans-serif;--font-cn:'PingFang SC','Microsoft YaHei',sans-serif}
 *,*::before,*::after{margin:0;padding:0;box-sizing:border-box}
 html{scroll-behavior:smooth;font-size:16px}
 body{font-family:var(--font-cn);background:var(--white);color:var(--black);overflow-x:hidden;-webkit-font-smoothing:antialiased}
@@ -131,6 +131,44 @@ a{color:inherit;text-decoration:none}
 .resume-toolbox h4{font-family:var(--font-en);font-size:.6875rem;font-weight:700;letter-spacing:.2em;color:var(--accent);margin-bottom:14px}
 @media(max-width:1024px){.resume-head{grid-template-columns:1fr;gap:24px}.resume-toolbox{gap:24px}}
 @media(max-width:768px){.resume{padding:60px 24px}.resume-cols{grid-template-columns:1fr}.resume-col,.resume-col+.resume-col{padding:32px 0;border-left:0}.resume-col+.resume-col{border-top:1px solid var(--gray)}.resume-toolbox{grid-template-columns:1fr;gap:32px}.resume-stats{margin-bottom:48px}}
+
+/* LIFE — personal practice, own palette */
+.life{display:none}
+.life{background:var(--paper);color:var(--moss);padding:100px 48px}
+.life-inner{max-width:1200px;margin:0 auto}
+.life-kicker{font-family:var(--font-en);font-size:.6875rem;font-weight:600;letter-spacing:.28em;text-transform:uppercase;color:var(--clay);margin-bottom:20px}
+.life-title{font-family:var(--font-en);font-size:clamp(2.5rem,6vw,4.5rem);font-weight:900;line-height:1.05;letter-spacing:-.02em}
+.life-title-cn{font-size:clamp(1.25rem,2.5vw,1.75rem);font-weight:800;margin-top:12px}
+.life-statement{font-size:clamp(1.125rem,2.2vw,1.5rem);font-weight:700;line-height:1.8;max-width:820px;margin:40px 0 16px}
+.life-statement-en{font-size:.8125rem;line-height:1.9;color:#5F6B5C;max-width:700px;font-style:italic}
+.blank{display:inline-block;min-width:280px;border-bottom:1px dashed var(--clay);color:var(--clay);font-weight:400;padding:0 8px}
+.blank-note{display:inline-block;font-size:.6875rem;font-weight:600;letter-spacing:.1em;color:var(--clay);border:1px dashed var(--clay);padding:4px 10px;margin-left:8px;vertical-align:middle}
+.practice-grid{display:grid;grid-template-columns:1fr 1fr;gap:0;margin-top:80px;border-top:1px solid var(--sage)}
+.practice-text{padding:48px 48px 48px 0}
+.practice-label{font-family:var(--font-en);font-size:.6875rem;font-weight:700;letter-spacing:.25em;color:var(--clay);margin-bottom:12px}
+.practice-name{font-size:clamp(1.5rem,3vw,2.25rem);font-weight:900;line-height:1.25;margin-bottom:20px}
+.practice-desc{font-size:.9375rem;line-height:2;color:#3B4A3D;margin-bottom:24px}
+.practice-facts{display:flex;flex-wrap:wrap;gap:8px}
+.practice-facts span{font-size:.6875rem;font-weight:600;padding:6px 14px;border:1px solid var(--sage);border-radius:2px}
+.practice-visual{padding:48px 0 48px 48px;display:grid;grid-template-columns:1fr 1fr;gap:12px;align-content:start}
+.practice-visual img{width:100%;aspect-ratio:4/5;object-fit:cover;border-radius:2px}
+.practice-visual img.wide{grid-column:1/-1;aspect-ratio:16/9}
+.practice-method{margin-top:56px;padding:32px 0;border-top:1px solid var(--sage);border-bottom:1px solid var(--sage);display:grid;grid-template-columns:repeat(3,1fr);gap:32px}
+.method-item h4{font-size:.9375rem;font-weight:800;margin-bottom:8px}
+.method-item p{font-size:.8125rem;line-height:1.85;color:#5F6B5C}
+.life-inputs{margin-top:80px}
+.life-inputs-title{font-family:var(--font-en);font-size:.6875rem;font-weight:700;letter-spacing:.25em;color:var(--clay);margin-bottom:8px}
+.life-inputs-sub{font-size:.75rem;color:#5F6B5C;margin-bottom:32px}
+.life-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:0}
+.life-card{padding:28px 24px;border-top:1px solid var(--sage);border-right:1px solid var(--sage);min-height:180px}
+.life-card:nth-child(3n){border-right:0}
+.life-card-num{font-family:var(--font-en);font-size:.6875rem;color:var(--clay);letter-spacing:.15em;margin-bottom:12px}
+.life-card h4{font-size:1rem;font-weight:800;margin-bottom:12px}
+.life-card p{font-size:.8125rem;line-height:1.85;color:#5F6B5C}
+.life-end{margin-top:64px;padding-top:32px;border-top:1px solid var(--sage);display:flex;justify-content:space-between;align-items:center;gap:24px;flex-wrap:wrap}
+.life-xhs{font-family:var(--font-en);font-size:.8125rem;font-weight:600;letter-spacing:.08em;color:var(--moss);border-bottom:1px solid var(--clay);padding-bottom:4px}
+@media(max-width:1024px){.practice-grid{grid-template-columns:1fr}.practice-text{padding:40px 0}.practice-visual{padding:0 0 40px}.life-grid{grid-template-columns:repeat(2,1fr)}.life-card:nth-child(3n){border-right:1px solid var(--sage)}.life-card:nth-child(2n){border-right:0}}
+@media(max-width:768px){.life{padding:60px 24px}.practice-method{grid-template-columns:1fr;gap:20px}.life-grid{grid-template-columns:1fr}.life-card,.life-card:nth-child(3n){border-right:0}.blank{min-width:160px}}
 </style>
 </head>
 <body>
@@ -138,8 +176,8 @@ a{color:inherit;text-decoration:none}
 <a href="#" class="nav-logo">JANE</a>
 <ul class="nav-links" id="navLinks">
 <li><a href="#about">About</a></li>
-<li><a href="#resume">Résumé</a></li>
 <li><a href="#cases">Work</a></li>
+<li><a href="#resume">Résumé</a></li>
 <li><a href="#contact">Contact</a></li>
 </ul>
 <button class="hamburger" id="hamburger" aria-label="Toggle menu">
@@ -160,6 +198,55 @@ a{color:inherit;text-decoration:none}
 <div class="hero-cn-name">简玉瑶</div>
 <div class="hero-en-name">JANEE</div>
 <div class="hero-tagline">Brand Strategy &bull; Visual Communication &bull; Cross-Cultural</div>
+</div>
+</div>
+</section>
+
+<section class="life" id="life">
+<div class="life-inner">
+<div class="life-kicker reveal">LIFE / 我先活成这样</div>
+<h2 class="life-title reveal">BEFORE<br>I DESIGN</h2>
+<p class="life-title-cn reveal">先有生活，才有设计</p>
+
+<p class="life-statement reveal"><span class="blank" style="min-width:520px">（这里写你的那句话：你为什么做这些）</span><span class="blank-note">你来填</span></p>
+<p class="life-statement-en reveal">A line in your own words — why you do any of this.</p>
+
+<div class="practice-grid reveal">
+<div class="practice-text">
+<div class="practice-label">01 / ONGOING PRACTICE</div>
+<h3 class="practice-name">寻境 · 自然沙龙</h3>
+<p class="practice-desc">从 2023 年的毕业设计「一物」开始，到大连的「寻境·迴」，再到华北电力大学的「这一盏茶的时间」。不是活动，是一场持续的实验：把人带回自然，让陌生人安静下来，然后问他们刚才在想什么。</p>
+<div class="practice-facts"><span>近 200 人参与</span><span>静默 20 分钟</span><span>自然材料 · 零成本</span><span>前后测记录</span></div>
+</div>
+<div class="practice-visual">
+<img src="images/xunjing-scene-forest.png" alt="寻境·迴 户外活动场景">
+<img src="images/xunjing-scene-banner.png" alt="参与者在共创布前">
+<img src="images/xunjing-poem-card.png" alt="参与者写的拼贴诗" class="wide">
+</div>
+</div>
+
+<div class="practice-method reveal">
+<div class="method-item"><h4>不解读、不分析、不建议</h4><p>带领人不点评作品、不分析人、不给工作建议。作品是参与者的，不是被评判的。</p></div>
+<div class="method-item"><h4>静默不能省</h4><p>20 分钟不说话，只做。这是活动和手工课的分界线，也是最有内容的部分。</p></div>
+<div class="method-item"><h4>留下证据</h4><p>同一张纸，进门和离开各填一次。别人讲感受，你有前后对比。</p></div>
+</div>
+
+<div class="life-inputs reveal">
+<div class="life-inputs-title">02 / WHAT FEEDS ME</div>
+<div class="life-inputs-sub">这些不是技能标签，是我的输入。每格一句话就够：一个具体场景，或者它怎么长进了沙龙里。</div>
+<div class="life-grid">
+<div class="life-card"><div class="life-card-num">01</div><h4>身心探索</h4><p><span class="blank" style="min-width:180px">（你自己的实践）</span></p></div>
+<div class="life-card"><div class="life-card-num">02</div><h4>阅读</h4><p><span class="blank" style="min-width:180px">（最近在读什么）</span></p></div>
+<div class="life-card"><div class="life-card-num">03</div><h4>party 策划</h4><p><span class="blank" style="min-width:180px">（你组过什么局）</span></p></div>
+<div class="life-card"><div class="life-card-num">04</div><h4>电影</h4><p><span class="blank" style="min-width:180px">（哪一部影响了你）</span></p></div>
+<div class="life-card"><div class="life-card-num">05</div><h4>美学</h4><p><span class="blank" style="min-width:180px">（你怎么看美）</span></p></div>
+<div class="life-card"><div class="life-card-num">06</div><h4>设计</h4><p><span class="blank" style="min-width:180px">（为什么它只是其中一块）</span></p></div>
+</div>
+</div>
+
+<div class="life-end reveal">
+<a href="https://www.xiaohongshu.com/user/profile/5ba6fda33c98790001f09c86" target="_blank" class="life-xhs">小红书 &rarr; 日常与现场</a>
+<span style="font-size:.75rem;color:#5F6B5C">文字待填 · 图片已就位</span>
 </div>
 </div>
 </section>
@@ -327,48 +414,11 @@ a{color:inherit;text-decoration:none}
 </div>
 </div>
 
-<div class="case-block">
-<div class="case-visual">
-<img src="images/case03-kebike-cover.png" alt="可比克" style="width:100%;height:100%;object-fit:cover;min-height:400px">
-</div>
-<div class="case-content">
-<div class="case-num">03</div>
-<div class="case-tag">校园营销 &middot; 真实执行</div>
-<h3 class="case-title">可比克</h3>
-<p class="case-sub">一场真实校园营销从0到1</p>
-<p class="case-desc">围绕可比克"轻负担，放开吃"品牌主题，结合毕业季情绪洞察，策划并执行校园快闪活动。从创意策划、场地设计到线上线下联动执行，两天触达500-600人次，获得真实传播数据。</p>
-<div class="case-tags">
-<span>主题洞察与创意策划</span>
-<span>4×6m快闪场地设计</span>
-<span>线上线下联动执行</span>
-<span>500-600人参与</span>
-</div>
-<div style="display:flex;gap:16px;margin-top:24px"><a href="case-03.html" class="case-link">View Case &rarr;</a><a href="pdfs/kebike-full.pdf" target="_blank" class="case-link">View PDF &rarr;</a></div>
-</div>
-</div>
-
-<div class="case-block reverse">
-<div class="case-visual">
-<img src="images/case02-gengmengyuan.png" alt="耕梦园 DREAM GARDEN" style="width:100%;height:100%;object-fit:cover;min-height:400px">
-</div>
-<div class="case-content">
-<div class="case-num">04</div>
-<div class="case-tag">有机蔬菜品牌 &middot; 营销策划</div>
-<h3 class="case-title">耕梦园 DREAM GARDEN</h3>
-<p class="case-sub">用数据说话的全链路营销策划</p>
-<p class="case-desc">基于消费者问卷调研数据与PEST宏观环境分析，为有机蔬菜品牌制定从大连到全国的三阶段品牌战略。规划涵盖小红书内容营销、共享厨房直播、便利店合作、Keep联名打卡及公益助农的多渠道推广方案。</p>
-<div class="case-tags">
-<span>消费者问卷调研</span>
-<span>PEST宏观分析</span>
-<span>三阶段品牌战略</span>
-<span>多渠道推广方案</span>
-</div>
-<div style="display:flex;gap:16px;margin-top:24px"><a href="case-02.html" class="case-link">View Case &rarr;</a><a href="pdfs/gengmengyuan-full.pdf" target="_blank" class="case-link">View PDF &rarr;</a></div>
-</div>
-</div>
 </section>
 <section class="section-label accent-text reveal" style="padding-top:40px">OTHER WORKS</section>
 <div class="gallery-grid">
+<a href="case-03.html" class="gallery-item reveal"><img src="images/cover-kebike.png" alt="可比克 校园营销" class="gallery-item-bg" style="object-fit:cover"><div class="gallery-item-label"><span>可比克 · 校园营销</span></div></a>
+<a href="case-02.html" class="gallery-item reveal"><img src="images/cover-gengmengyuan.png" alt="耕梦园 DREAM GARDEN" class="gallery-item-bg" style="object-fit:cover"><div class="gallery-item-label"><span>耕梦园 DREAM GARDEN</span></div></a>
 <a href="pdfs/xunjing.pdf" target="_blank" class="gallery-item reveal"><img src="images/cover-xunjing.png" alt="寻境 FIND YOUR REALM" class="gallery-item-bg" style="object-fit:cover"><div class="gallery-item-label"><span>寻境 FIND YOUR REALM</span></div></a>
 <a href="pdfs/jikexie.pdf" target="_blank" class="gallery-item reveal"><img src="images/cover-jikexie.png" alt="极客谈鞋 SNEAKER GEEK" class="gallery-item-bg" style="object-fit:cover"><div class="gallery-item-label"><span>极客谈鞋 SNEAKER GEEK</span></div></a>
 <a href="pdfs/guanhai.pdf" target="_blank" class="gallery-item reveal"><img src="images/cover-guanhai.png" alt="观海 GUANHAI" class="gallery-item-bg" style="object-fit:cover"><div class="gallery-item-label"><span>观海 GUANHAI</span></div></a>
@@ -376,7 +426,6 @@ a{color:inherit;text-decoration:none}
 <a href="pdfs/mountschool.pdf" target="_blank" class="gallery-item reveal"><img src="images/cover-mountschool.png" alt="Mount School" class="gallery-item-bg" style="object-fit:cover"><div class="gallery-item-label"><span>Mount School 品牌设计</span></div></a>
 <a href="pdfs/needii.pdf" target="_blank" class="gallery-item reveal"><img src="images/cover-needii.png" alt="NEEDii" class="gallery-item-bg" style="object-fit:cover"><div class="gallery-item-label"><span>NEEDii 宠物品牌</span></div></a>
 <a href="pdfs/pipihui.pdf" target="_blank" class="gallery-item reveal"><img src="images/cover-pipihui.png" alt="皮皮灰面包" class="gallery-item-bg" style="object-fit:cover"><div class="gallery-item-label"><span>皮皮灰面包 LOGO设计</span></div></a>
-<a href="pdfs/nisijie.pdf" target="_blank" class="gallery-item reveal"><img src="images/cover-nisijie.png" alt="蜀渝你四姐" class="gallery-item-bg" style="object-fit:cover"><div class="gallery-item-label"><span>蜀渝你四姐 冒菜品牌</span></div></a>
 </div>
 
 <section class="contact" id="contact">

@@ -69,6 +69,21 @@ a{color:inherit;text-decoration:none}
 .photo-gallery-wide{grid-column:span 2}
 @media(max-width:768px){.photo-gallery{grid-template-columns:repeat(2,1fr)}.photo-gallery-wide{grid-column:span 1}}
 
+
+/* full deck reader */
+.deck{padding:100px 0 40px;background:var(--dark)}
+.deck-head{padding:0 48px 48px;display:flex;justify-content:space-between;align-items:end;gap:24px;flex-wrap:wrap}
+.deck-label{font-family:var(--font-en);font-size:.6875rem;font-weight:600;letter-spacing:.25em;color:var(--accent);margin-bottom:12px}
+.deck-title{font-size:clamp(1.5rem,3vw,2.25rem);font-weight:800;color:var(--white)}
+.deck-count{font-family:var(--font-en);font-size:.75rem;color:rgba(255,255,255,.45);letter-spacing:.1em}
+.deck-pages{display:flex;flex-direction:column;gap:12px;align-items:center}
+.deck-page{width:min(92%,1100px);position:relative;background:#111;aspect-ratio:16/9;overflow:hidden;border-radius:2px}
+.deck-page img{width:100%;height:100%;object-fit:contain;display:block}
+.deck-page-num{position:absolute;right:12px;bottom:10px;font-family:var(--font-en);font-size:.625rem;letter-spacing:.1em;color:rgba(255,255,255,.55);background:rgba(0,0,0,.55);padding:4px 8px;border-radius:2px}
+.deck-foot{text-align:center;padding:48px 24px 0}
+.deck-foot a{font-family:var(--font-en);font-size:.75rem;font-weight:600;letter-spacing:.1em;color:rgba(255,255,255,.55);border-bottom:1px solid rgba(255,255,255,.3);padding-bottom:4px}
+@media(max-width:768px){.deck{padding:60px 0 20px}.deck-head{padding:0 24px 32px}.deck-page{width:94%}}
+
 </style>
 </head>
 <body>
@@ -208,6 +223,23 @@ a{color:inherit;text-decoration:none}
 </div>
 </div>
 </div>
+
+
+<section class="deck">
+<div class="deck-head">
+<div><div class="deck-label">FULL DECK</div><div class="deck-title">国际青少年共创营 · 完整方案</div></div>
+<div class="deck-count">6 PAGES / 逐页浏览</div>
+</div>
+<div class="deck-pages">
+<div class="deck-page"><img src="images/deck-worldvista/p01.jpg" alt="国际青少年共创营 · 完整方案 第1页" loading="lazy"><div class="deck-page-num">01 / 6</div></div>
+<div class="deck-page"><img src="images/deck-worldvista/p02.jpg" alt="国际青少年共创营 · 完整方案 第2页" loading="lazy"><div class="deck-page-num">02 / 6</div></div>
+<div class="deck-page"><img src="images/deck-worldvista/p03.jpg" alt="国际青少年共创营 · 完整方案 第3页" loading="lazy"><div class="deck-page-num">03 / 6</div></div>
+<div class="deck-page"><img src="images/deck-worldvista/p04.jpg" alt="国际青少年共创营 · 完整方案 第4页" loading="lazy"><div class="deck-page-num">04 / 6</div></div>
+<div class="deck-page"><img src="images/deck-worldvista/p05.jpg" alt="国际青少年共创营 · 完整方案 第5页" loading="lazy"><div class="deck-page-num">05 / 6</div></div>
+<div class="deck-page"><img src="images/deck-worldvista/p06.jpg" alt="国际青少年共创营 · 完整方案 第6页" loading="lazy"><div class="deck-page-num">06 / 6</div></div>
+</div>
+<div class="deck-foot"><a href="pdfs/worldvista-full.pdf" target="_blank">下载完整 PDF &rarr;</a></div>
+</section>
 
 <div class="cta">
 <p class="cta-text reveal">想看更多案例？</p>

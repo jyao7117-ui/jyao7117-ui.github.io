@@ -62,6 +62,21 @@ a{color:inherit;text-decoration:none}
 .footer{padding:24px 48px;text-align:center;border-top:1px solid var(--gray)}
 .footer p{font-size:.6875rem;color:var(--mid);font-family:var(--font-en);letter-spacing:.04em}
 @media(max-width:768px){.nav{padding:20px 24px}.case-hero{padding:120px 24px 60px}.section-block{padding:60px 24px}.content-grid{grid-template-columns:1fr;gap:40px}.stats-grid{grid-template-columns:repeat(2,1fr)}}
+
+/* full deck reader */
+.deck{padding:100px 0 40px;background:var(--dark)}
+.deck-head{padding:0 48px 48px;display:flex;justify-content:space-between;align-items:end;gap:24px;flex-wrap:wrap}
+.deck-label{font-family:var(--font-en);font-size:.6875rem;font-weight:600;letter-spacing:.25em;color:var(--accent);margin-bottom:12px}
+.deck-title{font-size:clamp(1.5rem,3vw,2.25rem);font-weight:800;color:var(--white)}
+.deck-count{font-family:var(--font-en);font-size:.75rem;color:rgba(255,255,255,.45);letter-spacing:.1em}
+.deck-pages{display:flex;flex-direction:column;gap:12px;align-items:center}
+.deck-page{width:min(92%,1100px);position:relative;background:#111;aspect-ratio:16/9;overflow:hidden;border-radius:2px}
+.deck-page img{width:100%;height:100%;object-fit:contain;display:block}
+.deck-page-num{position:absolute;right:12px;bottom:10px;font-family:var(--font-en);font-size:.625rem;letter-spacing:.1em;color:rgba(255,255,255,.55);background:rgba(0,0,0,.55);padding:4px 8px;border-radius:2px}
+.deck-foot{text-align:center;padding:48px 24px 0}
+.deck-foot a{font-family:var(--font-en);font-size:.75rem;font-weight:600;letter-spacing:.1em;color:rgba(255,255,255,.55);border-bottom:1px solid rgba(255,255,255,.3);padding-bottom:4px}
+@media(max-width:768px){.deck{padding:60px 0 20px}.deck-head{padding:0 24px 32px}.deck-page{width:94%}}
+
 </style>
 </head>
 <body>
@@ -175,6 +190,43 @@ a{color:inherit;text-decoration:none}
 </div>
 </div>
 </div>
+
+
+<section class="deck">
+<div class="deck-head">
+<div><div class="deck-label">FULL DECK</div><div class="deck-title">可比克 · 完整方案</div></div>
+<div class="deck-count">26 PAGES / 逐页浏览</div>
+</div>
+<div class="deck-pages">
+<div class="deck-page"><img src="images/deck-kebike/p01.jpg" alt="可比克 · 完整方案 第1页" loading="lazy"><div class="deck-page-num">01 / 26</div></div>
+<div class="deck-page"><img src="images/deck-kebike/p02.jpg" alt="可比克 · 完整方案 第2页" loading="lazy"><div class="deck-page-num">02 / 26</div></div>
+<div class="deck-page"><img src="images/deck-kebike/p03.jpg" alt="可比克 · 完整方案 第3页" loading="lazy"><div class="deck-page-num">03 / 26</div></div>
+<div class="deck-page"><img src="images/deck-kebike/p04.jpg" alt="可比克 · 完整方案 第4页" loading="lazy"><div class="deck-page-num">04 / 26</div></div>
+<div class="deck-page"><img src="images/deck-kebike/p05.jpg" alt="可比克 · 完整方案 第5页" loading="lazy"><div class="deck-page-num">05 / 26</div></div>
+<div class="deck-page"><img src="images/deck-kebike/p06.jpg" alt="可比克 · 完整方案 第6页" loading="lazy"><div class="deck-page-num">06 / 26</div></div>
+<div class="deck-page"><img src="images/deck-kebike/p07.jpg" alt="可比克 · 完整方案 第7页" loading="lazy"><div class="deck-page-num">07 / 26</div></div>
+<div class="deck-page"><img src="images/deck-kebike/p08.jpg" alt="可比克 · 完整方案 第8页" loading="lazy"><div class="deck-page-num">08 / 26</div></div>
+<div class="deck-page"><img src="images/deck-kebike/p09.jpg" alt="可比克 · 完整方案 第9页" loading="lazy"><div class="deck-page-num">09 / 26</div></div>
+<div class="deck-page"><img src="images/deck-kebike/p10.jpg" alt="可比克 · 完整方案 第10页" loading="lazy"><div class="deck-page-num">10 / 26</div></div>
+<div class="deck-page"><img src="images/deck-kebike/p11.jpg" alt="可比克 · 完整方案 第11页" loading="lazy"><div class="deck-page-num">11 / 26</div></div>
+<div class="deck-page"><img src="images/deck-kebike/p12.jpg" alt="可比克 · 完整方案 第12页" loading="lazy"><div class="deck-page-num">12 / 26</div></div>
+<div class="deck-page"><img src="images/deck-kebike/p13.jpg" alt="可比克 · 完整方案 第13页" loading="lazy"><div class="deck-page-num">13 / 26</div></div>
+<div class="deck-page"><img src="images/deck-kebike/p14.jpg" alt="可比克 · 完整方案 第14页" loading="lazy"><div class="deck-page-num">14 / 26</div></div>
+<div class="deck-page"><img src="images/deck-kebike/p15.jpg" alt="可比克 · 完整方案 第15页" loading="lazy"><div class="deck-page-num">15 / 26</div></div>
+<div class="deck-page"><img src="images/deck-kebike/p16.jpg" alt="可比克 · 完整方案 第16页" loading="lazy"><div class="deck-page-num">16 / 26</div></div>
+<div class="deck-page"><img src="images/deck-kebike/p17.jpg" alt="可比克 · 完整方案 第17页" loading="lazy"><div class="deck-page-num">17 / 26</div></div>
+<div class="deck-page"><img src="images/deck-kebike/p18.jpg" alt="可比克 · 完整方案 第18页" loading="lazy"><div class="deck-page-num">18 / 26</div></div>
+<div class="deck-page"><img src="images/deck-kebike/p19.jpg" alt="可比克 · 完整方案 第19页" loading="lazy"><div class="deck-page-num">19 / 26</div></div>
+<div class="deck-page"><img src="images/deck-kebike/p20.jpg" alt="可比克 · 完整方案 第20页" loading="lazy"><div class="deck-page-num">20 / 26</div></div>
+<div class="deck-page"><img src="images/deck-kebike/p21.jpg" alt="可比克 · 完整方案 第21页" loading="lazy"><div class="deck-page-num">21 / 26</div></div>
+<div class="deck-page"><img src="images/deck-kebike/p22.jpg" alt="可比克 · 完整方案 第22页" loading="lazy"><div class="deck-page-num">22 / 26</div></div>
+<div class="deck-page"><img src="images/deck-kebike/p23.jpg" alt="可比克 · 完整方案 第23页" loading="lazy"><div class="deck-page-num">23 / 26</div></div>
+<div class="deck-page"><img src="images/deck-kebike/p24.jpg" alt="可比克 · 完整方案 第24页" loading="lazy"><div class="deck-page-num">24 / 26</div></div>
+<div class="deck-page"><img src="images/deck-kebike/p25.jpg" alt="可比克 · 完整方案 第25页" loading="lazy"><div class="deck-page-num">25 / 26</div></div>
+<div class="deck-page"><img src="images/deck-kebike/p26.jpg" alt="可比克 · 完整方案 第26页" loading="lazy"><div class="deck-page-num">26 / 26</div></div>
+</div>
+<div class="deck-foot"><a href="pdfs/kebike-full.pdf" target="_blank">下载完整 PDF &rarr;</a></div>
+</section>
 
 <div class="cta">
 <p class="cta-text reveal">想看更多案例？</p>
