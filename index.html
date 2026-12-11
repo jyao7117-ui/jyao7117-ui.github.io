@@ -169,6 +169,22 @@ a{color:inherit;text-decoration:none}
 .life-xhs{font-family:var(--font-en);font-size:.8125rem;font-weight:600;letter-spacing:.08em;color:var(--moss);border-bottom:1px solid var(--clay);padding-bottom:4px}
 @media(max-width:1024px){.practice-grid{grid-template-columns:1fr}.practice-text{padding:40px 0}.practice-visual{padding:0 0 40px}.life-grid{grid-template-columns:repeat(2,1fr)}.life-card:nth-child(3n){border-right:1px solid var(--sage)}.life-card:nth-child(2n){border-right:0}}
 @media(max-width:768px){.life{padding:60px 24px}.practice-method{grid-template-columns:1fr;gap:20px}.life-grid{grid-template-columns:1fr}.life-card,.life-card:nth-child(3n){border-right:0}.blank{min-width:160px}}
+/* current company */
+.company{padding:96px 48px;background:var(--paper)}
+.company-inner{max-width:1200px;margin:0 auto}
+.company-kicker{font-family:var(--font-en);font-size:.6875rem;font-weight:700;letter-spacing:.25em;color:#8C3530;margin-bottom:12px}
+.company-title{font-size:clamp(1.75rem,3.4vw,2.75rem);font-weight:800;line-height:1.3;color:var(--black);margin-bottom:40px}
+.company-grid{display:grid;grid-template-columns:minmax(0,420px) 1fr;gap:72px;align-items:start}
+.company-visual img{width:100%;height:auto;display:block;filter:grayscale(100%) contrast(1.05)}
+.company-role{font-size:.75rem;letter-spacing:.08em;color:#8C3530;font-weight:600;margin-bottom:18px}
+.company-mission{font-size:clamp(1rem,1.8vw,1.375rem);font-weight:700;line-height:1.8;color:#8C3530;margin-bottom:24px;padding-left:16px;border-left:3px solid #8C3530}
+.company-desc{font-size:.875rem;line-height:2;color:#4A4038;margin-bottom:20px}
+.company-since{font-family:var(--font-en);font-size:.6875rem;letter-spacing:.14em;color:var(--mid);margin-bottom:8px}
+.company-one{font-size:1rem;font-weight:700;line-height:1.8;color:var(--black);margin-top:28px;padding-top:24px;border-top:1px solid rgba(140,53,48,.25)}
+.company-one em{font-style:normal;color:#8C3530}
+.company-me{margin-top:24px;font-size:.875rem;line-height:1.9;color:#4A4038;background:rgba(140,53,48,.06);padding:16px 20px;border-left:2px solid #8C3530}
+.company-me b{font-weight:700;color:#8C3530}
+@media(max-width:768px){.company{padding:60px 24px}.company-grid{grid-template-columns:1fr;gap:32px}.company-visual{max-width:320px}}
 </style>
 </head>
 <body>
@@ -319,7 +335,6 @@ a{color:inherit;text-decoration:none}
 <div class="resume-item">
 <h4>传播学 · 硕士在读</h4>
 <div class="meta">视觉传播与文化传播方向</div>
-<p>品牌区域传播 / 品牌整合营销 / 品牌 VIS 视觉设计 / 信息可视化设计 / 创意思维</p>
 </div>
 <div class="resume-item">
 <h4>视觉传达设计 · 本科</h4>
@@ -329,7 +344,7 @@ a{color:inherit;text-decoration:none}
 <div class="resume-item" style="border-top:2px solid var(--black);margin-top:24px">
 <h4>获奖经历</h4>
 <div class="meta">AWARDS</div>
-<p>第三届当代青年美术设计大赛「年轮指针」国奖三等奖<br>第三届「第嘉杯」中华优秀传统文化创新设计大赛 二等奖<br>学院奖 2023 秋季 · 桃花姬「三生三世桃花至桃源」优秀奖<br>学院奖 2022 秋季 ·「无穷食品」平面招贴 优秀奖 / 入围奖<br>校级大创 ·「耕梦园」高校有机蔬果品牌创新设计<br>校级大创 · 辽宁传统非遗数字文化体验馆开发与应用研究</p>
+<p>第三届当代青年美术设计大赛「年轮指针」国奖三等奖<br>第三届「第嘉杯」中华优秀传统文化创新设计大赛 二等奖<br>学院奖 2023 秋季 · 桃花姬「三生三世桃花至桃源」优秀奖<br>学院奖 2022 秋季 ·「无穷食品」平面招贴 优秀奖 / 入围奖<br>校级大创 ·「耕梦园」高校有机蔬果品牌创新设计<br>省级大创 · 辽宁传统非遗数字文化体验馆开发与应用研究</p>
 </div>
 </div>
 <div class="resume-col reveal">
@@ -368,6 +383,24 @@ a{color:inherit;text-decoration:none}
 <div><h4>SOFTWARE SKILLS</h4><div class="chips"><span>Ps</span><span>Ai</span><span>Pr</span><span>Codex</span><span>Procreate</span><span>Xmind</span><span>Wps</span><span>ChatGPT</span></div></div>
 <div><h4>VOCATIONAL SKILLS</h4><div class="chips"><span>文案撰写</span><span>英语口语</span><span>活动策划</span><span>创意思维</span><span>排版设计</span><span>品牌管理</span></div></div>
 <div><h4>HOBBIES</h4><div class="chips"><span>绘画</span><span>音乐</span><span>电影</span><span>阅读</span><span>摄影</span></div></div>
+</div>
+</div>
+</section>
+
+<section class="company" id="company">
+<div class="company-inner">
+<div class="company-kicker reveal">WHERE I AM NOW / 此刻所在</div>
+<h2 class="company-title reveal">五洲汉风教育科技（北京）有限公司</h2>
+<div class="company-grid">
+<div class="company-visual reveal"><img src="images/worldvista-office.png" alt="五洲汉风办公所在大楼"></div>
+<div class="company-text reveal">
+<div class="company-role">教育部中外语言交流合作中心直属企业</div>
+<p class="company-mission">以国际语言讲述中国故事，<br>以中国视角展示世界文明。</p>
+<p class="company-since">EST. 2005 · BEIJING</p>
+<p class="company-desc">自 2005 年成立以来，依托孔子学院遍布全球的网点与资源，业务涵盖国际中文教育、国际交流、国际会展、国际团组接待、文化创意等，是中外文化双向交流事业的国家级核心推动者。</p>
+<p class="company-one">二十年来只做一件事：<em>把中文教育、文化交流与教育资源，送到需要它们的地方。</em></p>
+<p class="company-me">我在这里负责 <b>项目统筹与执行</b>，把跨文化沟通从方案带到现场。</p>
+</div>
 </div>
 </div>
 </section>
